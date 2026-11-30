@@ -31,12 +31,12 @@ The location of Seymour Airport is particularly important because it represents 
   <div style="margin-bottom: 15px; text-align: center;">
     <img src="images/Island(cucumber).jpg" alt="Brown sea cucumber" width="250">
     <br>
-    <sub><em>Brown sea cucumber (Isostichopus fuscus), a species threatened by illegal commercial harvesting around the islands.<sup><a href="#fn:26">26</a></sup></em></sub>
+    <sub><em>Brown sea cucumber (Isostichopus fuscus), a species threatened by illegal commercial harvesting around the islands.<sup><a href="#fn:27">27</a></sup></em></sub>
   </div>
   <div style="margin-bottom: 15px; text-align: center;">
     <img src="images/Island(lobster).jpg" alt="Red spiny lobster" width="250">
     <br>
-    <sub><em>Red spiny lobster (Panulirus penicillatus), a species showing signs of recovery following overexploitation.<sup><a href="#fn:27">27</a></sup></em></sub>
+    <sub><em>Red spiny lobster (Panulirus penicillatus), a species showing signs of recovery following overexploitation.<sup><a href="#fn:28">28</a></sup></em></sub>
   </div>
 </div>
 The most notable protests occurred from 1995 to 2004 regarding fishing limits for sea cucumbers, sharks, lobsters, and the use of semi-industrial techniques. A 1995 New York Times article captures the energy and public mindset in the very beginning of this trend. Despite increased income for the Park Service, the municipalities failed to see in improvement in their quality of life, they felt neglected and in turn made dire threats including burning down facilities and slaughtering the protected wildlife. [^5] The public became more violent particularly in 1996 when protesters slit the throats of nine giant tortoises and then vandalized and looted facilities and held numerous individuals and animals hostage. [^6] These events demonstrate that conservation does not stop at protecting wildlife. Mainland Ecuador and the Galápagos Islands are deeply connected as represented by the line between the Manta port and Puerto Ayora. The Ecuadorian government has a long history of struggling to balance the needs of the residents and the needs of the wildlife and researchers. 
@@ -45,13 +45,13 @@ The most notable protests occurred from 1995 to 2004 regarding fishing limits fo
     <td align="center" style="max-width: 500px;">
       <img src="images/Island(tortoise).jpg" alt="Giant tortoise" width="500">
       <br>
-      <sub><em>Galápagos giant tortoise, a species affected by historical human exploitation and introduced species.<sup><a href="#fn:28">28</a></sup></em></sub>
+      <sub><em>Galápagos giant tortoise, a species affected by historical human exploitation and introduced species.<sup><a href="#fn:29">29</a></sup></em></sub>
     </td>
   </tr>
 </table>
 <br clear="all">
 
-## International Fishing and the Galápagos Marine Reserve
+## Domestic and International Fishing threatening the Galápagos Marine Reserve
 
 Before turning to the fishing lines, it helps to explain how I sorted the places on my map according to two types: vertical and horizontal. A vertical place is a location inside the Galápagos where history builds up in layers, so a single building, area, or island can be read through the laws, threats, and restoration projects that happened there over time. A horizontal place is a location outside the islands, in this case a port, a market, or an organization's headquarters, whose importance comes from how it reaches out and connects to the Galápagos through sales, migration, funding, or oversight. The lines on the map tie the two together by showing how demand and decisions in horizontal places shaped events in vertical ones.
 
@@ -67,7 +67,7 @@ The Galápagos Marine Reserve (GMR) is a clear example of a vertical place. Ecua
 </table>
 Pressure on the reserve also came from far away. The long lines from Guangzhou and Tokyo are horizontal connections. They represent international seafood demand, particularly for shark fins and tuna, rather than the exact routes of any vessel. This demand matters because shark fishing driven by the fin trade is considered the leading cause of shark population declines worldwide. [^11]
 
-The clearest example of this connection is the detention of the *Fu Yuan Yu Leng 999*. This Chinese-flagged ship was a reefer, a refrigerated cargo vessel that collects catch from other boats instead of fishing itself. In August 2017, the Galápagos National Park's monitoring center alerted the Ecuadorian Navy to a large vessel crossing the reserve without authorization, and the ship was detained about twelve miles north of Punta Pitt on San Cristóbal Island. [^11] Its cargo included 7,639 sharks, one of the largest seizures recorded. Researchers examined a sample of 929 of them, about 12 percent, and identified twelve species, nine of which the IUCN considers Vulnerable or at higher risk. [^11] The vessel was escorted to Puerto Baquerizo Moreno, where a judge sentenced the crew to prison terms of between one and four years. [^11] [^12] Punta Pitt is a vertical place because it records one moment in the reserve's enforcement history. It is important to note that the lines from Guangzhou and Tokyo to Punta Pitt are symbolic. The research I cite does not trace the direct path of this particular shipment or its path to any named buyer, so the lines represent the wider markets that fuel this type of fishing.
+The clearest example of this connection is the detention of the *Fu Yuan Yu Leng 999*. This Chinese-flagged ship was a reefer, a refrigerated cargo vessel that collects catch from other boats instead of fishing itself. In August 2017, the Galápagos National Park's monitoring center alerted the Ecuadorian Navy to a large vessel crossing the reserve without authorization, and the ship was detained about twelve miles north of Punta Pitt on San Cristóbal Island. [^11] Its cargo included 7,639 sharks, one of the largest seizures recorded. Researchers examined a sample of 929 of them, about 12%, and identified twelve species, nine of which the IUCN considers Vulnerable or at higher risk. [^11] The vessel was escorted to Puerto Baquerizo Moreno, where a judge sentenced the crew to prison terms of between one and four years. [^11] [^12] Punta Pitt is a vertical place because it records one moment in the reserve's enforcement history. Tokyo is a horizontal place, representing the Japanese fish markets and their connection to the GMR. Prior to the establishment of the GMR in 1998, Japanese industrial longline fishing fleets were traveling the pacific including the Galápagos, devestating the tuna and shark population. [^13] It is important to note that the lines from Guangzhou and Tokyo to Punta Pitt are symbolic of this industrial fishing relationship. The research I cite does not trace the direct path of this particular shipment or its path to any named buyer, so the lines represent the wider markets that fuel this type of fishing.
 <br clear="all">
 <br>
 <table style="float: left; width: auto; margin-right: 20px; margin-bottom: 10px;">
@@ -79,7 +79,7 @@ The clearest example of this connection is the detention of the *Fu Yuan Yu Leng
     </td>
   </tr>
 </table>
-However, not all fishing pressure came from overseas. Manta is Ecuador's major tuna port and appears on the map as a horizontal place. Researchers describe it as the most important tuna processing cluster in the Eastern Pacific, receiving landings from Ecuador's fleet and from other fleets. [^13] I connect Manta to Puerto Ayora, where the violent protests took place, to show that the dispute over fishing limits in the islands was part of Ecuador's wider fishing economy and not only a local Galápagos conflict. Like the other lines, this one is once again symbolic rather than a record of vessel routes. Fishing pressure comes from many more places than my map is able to show.
+However, not all fishing pressure came from overseas. Manta is Ecuador's major tuna port and appears on the map as a horizontal place. Researchers describe it as the most important tuna processing cluster in the Eastern Pacific, receiving landings from Ecuador's fleet and from other fleets. [^14] I connect Manta to Puerto Ayora, where the violent protests took place, to show that the dispute over fishing limits in the islands was part of Ecuador's wider fishing economy and not only a local Galápagos conflict. Like the other lines, this one is once again symbolic rather than a record of vessel routes. Fishing pressure comes from many more places than my map is able to show.
 <br clear="all">
 
 ## International Collaboration and Environmental Restoration
@@ -94,7 +94,7 @@ However, not all fishing pressure came from overseas. Manta is Ecuador's major t
 </table>
 Nevertheless, not all international connections have contributed to environmental threats. My map also includes UNESCO's World Heritage Centre in Paris, the International Union for Conservation of Nature (IUCN) in Gland, and the Galápagos Conservation Trust (GCT) in London. These are considered horizontal places because, from a distance, they connect to the islands through international oversight, scientific advancements, and funding.
 
-UNESCO first recognized the Galápagos as a World Heritage Site in 1978 and added the marine reserve in 2001. [^9] In 2007, the islands were placed on the List of World Heritage in Danger at Ecuador's own request. UNESCO's records point to threats such as invasive species, a high immigration rate, unsustainable tourism development, and excessive fishing pressure in the reserve. [^14] On the map, a line from Paris leads to the 2001 World Heritage Site (Marine Reserve) and a line from Gland leads to the Galápagos National Park Directorate headquarters. IUCN, which advises UNESCO on their natural sites, took part in the April 2007 mission to the islands and recommended the “in danger” listing. [^14] [^15] The Galápagos National Park Directorate headquarters is a facility on the islands responsible for enforcing the new conservation policies. As a result, in 2010, the World Heritage Committee removed the islands from the danger list after recognizing Ecuador's progress on corrective measures, while still asking for follow-up on remaining concerns. [^16]
+UNESCO first recognized the Galápagos as a World Heritage Site in 1978 and added the marine reserve in 2001. [^9] In 2007, the islands were placed on the List of World Heritage in Danger at Ecuador's own request. UNESCO's records point to threats such as invasive species, a high immigration rate, unsustainable tourism development, and excessive fishing pressure in the reserve. [^15] On the map, a line from Paris leads to the 2001 World Heritage Site (Marine Reserve) and a line from Gland leads to the Galápagos National Park Directorate headquarters. IUCN, which advises UNESCO on their natural sites, took part in the April 2007 mission to the islands and recommended the “in danger” listing. [^15] [^16] The Galápagos National Park Directorate headquarters is a facility on the islands responsible for enforcing the new conservation policies. As a result, in 2010, the World Heritage Committee removed the islands from the danger list after recognizing Ecuador's progress on corrective measures, while still asking for follow-up on remaining concerns. [^17]
 <br clear="all">
 <br>
 <table style="float: left; width: auto; margin-right: 20px; margin-bottom: 10px;">
@@ -102,25 +102,25 @@ UNESCO first recognized the Galápagos as a World Heritage Site in 1978 and adde
     <td align="center" style="max-width: 400px;">
       <img src="images/Island(goat).jpg" alt="Invasive goats" width="400">
       <br>
-      <sub><em>Image of invasive feral goats on Isabela Island, feeding off the grass land and harmfully altering the giant tortoise environment.<sup><a href="#fn:29">29</a></sup></em></sub>
+      <sub><em>Image of invasive feral goats on Isabela Island, feeding off the grass land and harmfully altering the giant tortoise environment.<sup><a href="#fn:30">30</a></sup></em></sub>
     </td>
   </tr>
 </table>
-The Galápagos Conservation Trust, established in London in 1995, is another horizontal place; it is a charity that raises support abroad for conservation in the islands. [^3] My map connects London to two restoration projects, which are vertical places because their results occurred on particular islands within the Galápagos. Project Isabela, initiated in 1997 and completed in 2006, set out to remove introduced goats, pigs, and donkeys from northern Isabela, Santiago, and Pinta, after goats had destroyed the vegetation and tortoise habitat on Alcedo Volcano. [^17] GCT was one of several organizations that supported this project. [^18] Project Pinzón followed, to respond to the introduction of black rats that had prevented Pinzón giant tortoise hatchlings from surviving for roughly a century. In December 2012, the Galápagos National Park Directorate, Island Conservation, and other partners eradicated the rats, and in December 2014 researchers found the first surviving wild hatchlings in more than 100 years. [^19] GCT lists the Pinzón island's restoration among its many projects. [^20] Together, these projects show how specific application of scientific research, international funding, and Ecuadorian conservation enforcement have helped restore damaged ecosystems on the islands.
+The Galápagos Conservation Trust, established in London in 1995, is another horizontal place; it is a charity that raises support abroad for conservation in the islands. [^3] My map connects London to two restoration projects, which are vertical places because their results occurred on particular islands within the Galápagos. Project Isabela, initiated in 1997 and completed in 2006, set out to remove introduced goats, pigs, and donkeys from northern Isabela, Santiago, and Pinta, after goats had destroyed the vegetation and tortoise habitat on Alcedo Volcano. [^18] GCT was one of several organizations that supported this project. [^19] Project Pinzón followed, to respond to the introduction of black rats that had prevented Pinzón giant tortoise hatchlings from surviving for roughly a century. In December 2012, the Galápagos National Park Directorate, Island Conservation, and other partners eradicated the rats, and in December 2014 researchers found the first surviving wild hatchlings in more than 100 years. [^20] GCT lists the Pinzón island's restoration among its many projects. [^20] Together, these projects show how specific application of scientific research, international funding, and Ecuadorian conservation enforcement have helped restore damaged ecosystems on the islands.
 <br clear="all">
 <div style="float: right; width: 250px; margin-left: 20px; margin-bottom: 10px;">
   <div style="margin-bottom: 15px; text-align: center;">
     <img src="images/Island(yao).jpg" alt="Yao Ming ad" width="250">
     <br>
-    <sub><em>WildAid and Yao Ming poster depicting PSA campaign to stop the consumption of shark fins.<sup><a href="#fn:30">30</a></sup></em></sub>
+    <sub><em>WildAid and Yao Ming poster depicting PSA campaign to stop the consumption of shark fins.<sup><a href="#fn:31">31</a></sup></em></sub>
   </div>
 </div>
-Though, relevant conservation efforts can also be observed far from the GMR border. Two points in Eastern Asia, Taiwan and Beijing, capture monumental changes in fishing market regulations that have assisted in protecting the Galápagos’ aquatic life. These places have no lines connecting them to the islands because they represent shifts in policy and public attitudes on an international scale that highly impacts activity around the islands, not flows of people or goods. In 2012, Taiwan adopted rules requiring sharks to be landed with their fins attached, and international media described it as the first Asian government to ban shark finning. [^21] [^22] In China, the conservation group WildAid began a shark fin campaign in 2006 that used public service announcements featuring basketball star Yao Ming, with a simple message:
+Though, relevant conservation efforts can also be observed far from the GMR border. Two points in Eastern Asia, Taiwan and Beijing, capture monumental changes in fishing market regulations that have assisted in protecting the Galápagos’ aquatic life. These places have no lines connecting them to the islands because they represent shifts in policy and public attitudes on an international scale that highly impacts activity around the islands, not flows of people or goods. In 2012, Taiwan adopted rules requiring sharks to be landed with their fins attached, and international media described it as the first Asian government to ban shark finning. [^22] [^23] In China, the conservation group WildAid began a shark fin campaign in 2006 that used public service announcements featuring basketball star Yao Ming, with a simple message:
 > "When the buying stops, the killing can too."
 >
-> WildAid, *Evidence of Decline in Shark Fin Demand: China* (WildAid, August 2014). [^23]
+> WildAid, *Evidence of Decline in Shark Fin Demand: China* (WildAid, August 2014). [^24]
 
-WildAid's own 2014 survey reported that shark fin vendors in Guangzhou saw sales fall by 82% over two years. [^23] Due to the fact that this figure comes from the organization that ran the campaign, and because the Chinese government also announced a ban on shark fin at official banquets in 2012, the decline cannot be directly credited to a single cause. [^23] It also did not end the threat to sharks entirely. The 2017 seizure of the *Fu Yuan Yu Leng 999* shows that pressure on shark populations continued.
+WildAid's own 2014 survey reported that shark fin vendors in Guangzhou saw sales fall by 82% over two years. [^24] Due to the fact that this figure comes from the organization that ran the campaign, and because the Chinese government also announced a ban on shark fin at official banquets in 2012, the decline cannot be directly credited to a single cause. [^24] It also did not end the threat to sharks entirely. The 2017 seizure of the *Fu Yuan Yu Leng 999* shows that pressure on shark populations continued.
 
 ## Methodology for Mapping
 
@@ -132,7 +132,7 @@ Individual points were selected based on their historical importance and their a
 
 ## Limitations
 
-One limitation of my map is that it cannot show the full extent of environmental damage caused by human activity. The fishing lines represent international demand, but they cannot show the exact routes taken by vessels or how long those vessels remained within protected waters. The Jessica oil spill is another example of an event that a single point cannot fully represent. The tanker shipwrecked in January 2001 at the entrance to the port of Puerto Baquerizo Moreno on San Cristóbal, carrying about 160,000 gallons of diesel and 80,000 gallons of bunker fuel, according to UNESCO's records. [^24] The spill did not stay near the wreck. Slicks threatened Santa Cruz and Isabela, and the largest numbers of affected animals were reported on San Cristóbal and Santa Fe. [^25]
+One limitation of my map is that it cannot show the full extent of environmental damage caused by human activity. The fishing lines represent international demand, but they cannot show the exact routes taken by vessels or how long those vessels remained within protected waters. The Jessica oil spill is another example of an event that a single point cannot fully represent. The tanker shipwrecked in January 2001 at the entrance to the port of Puerto Baquerizo Moreno on San Cristóbal, carrying about 160,000 gallons of diesel and 80,000 gallons of bunker fuel, according to UNESCO's records. [^25] The spill did not stay near the wreck. Slicks threatened Santa Cruz and Isabela, and the largest numbers of affected animals were reported on San Cristóbal and Santa Fe. [^26]
 <br>
 <table style="float: right; width: auto; margin-left: 20px; margin-bottom: 10px;">
   <tr>
@@ -156,36 +156,38 @@ If you're interested in continuing to learn about the Galápagos' rich history a
 <br>
 <br>
 <div markdown="1" style="display: none;">
-[^26] [^27] [^28] [^29] [^30]
+[^27] [^28] [^29] [^30] [^31] 
 </div>
 
 [^1]: Jimmy Martínez-Ortiz, Alexandre M. Aires-da-Silva, Cleridy E. Lennert-Cody, and Mark N. Maunder, *The Ecuadorian Artisanal Fishery for Large Pelagics: Species Composition and Spatio-Temporal Dynamics* (PLOS ONE, 2015).
 [^2]: MIT 12.000 Student Research Team, *The Special Law of Galápagos* (Massachusetts Institute of Technology, 2008).
 [^3]: Galapagos Conservation Trust, *30 Years of Galapagos Conservation Trust* (Galapagos Conservation Trust, 2025).
-[^4]: Alex Bellos, *Galapagos Turmoil: Tortoises Dragged into Fishing War* (The Guardian, December 30, 2000). 
-[^5]: Douglas Jehl Schemo, *Galapagos Islands Journal: Homo Sapiens at War on Darwin’s Peaceful Isles* (The New York Times, November 28, 1995). 
-[^6]: Jim Wyss, *Turmoil in Paradise: Galapagos Fishermen Revolt Against Strict Quota on Lobster* (San Francisco Chronicle, December 10, 2000).
+[^4]: Alex Bellos, *Galapagos Turmoil: Tortoises Dragged into Fishing War* (The Guardian, 2000). 
+[^5]: Douglas Jehl Schemo, *Galapagos Islands Journal: Homo Sapiens at War on Darwin’s Peaceful Isles* (The New York Times, 1995). 
+[^6]: Jim Wyss, *Turmoil in Paradise: Galapagos Fishermen Revolt Against Strict Quota on Lobster* (San Francisco Chronicle, 2000).
 [^7]: Andrés Pazmiño, *Silvia Serrao-Neumann, and Darryl Low Choy, Towards Comprehensive Policy Integration for the Sustainability of Small Islands: A Landscape-Scale Planning Approach for the Galápagos Islands* (Sustainability, 2018).
 [^8]: Tyler D. Eddy, Alan M. Friedlander, and Pelayo Salinas de León, *Ecosystem Effects of Fishing and El Niño at the Galápagos Marine Reserve* (PeerJ, 2019).
 [^9]: UNESCO World Heritage Committee, *Decision 25 COM XB: Galápagos Islands* [Extension to Include the Galápagos Marine Reserve] (UNESCO, 2001).
 [^10]: Renato Cáceres, Jeremy Pittman, Mauricio Castrejón, and Peter Deadman, *The Evolution of Polycentric Governance in the Galapagos Small-Scale Fishing Sector* (Environmental Management, 2022).
 [^11]: Elisa Bonaccorso et al., *International Fisheries Threaten Globally Endangered Sharks in the Eastern Tropical Pacific Ocean: The Case of the Fu Yuan Yu Leng 999 Reefer Vessel Seized Within the Galápagos Marine Reserve* (Scientific Reports, 2021).
-[^12]: Silvia Bor, *Chinese Vessel Crew Detained in Galápagos Marine Reserve Sentenced for Transport and Possession of Endangered Sharks* (WildAid, August 30, 2017).
-[^13]: Vishwanie Maharaj, *Complications of Designing Tenure Rights Programs for Highly Migratory Fisheries: Eastern Pacific Tropical Tuna Fisheries* (Food and Agriculture Organization of the United Nations, n.d.).
-[^14]: UNESCO World Heritage Centre, *Galápagos Islands: State of Conservation* (UNESCO, n.d.).
-[^15]: International Union for Conservation of Nature, *Thirteen World Heritage Sites Stay on Danger List* (IUCN, 2009).
-[^16]: UNESCO World Heritage Committee, *Decision 34 COM 7A.15: Galápagos Islands (Ecuador)* (UNESCO, 2010).
-[^17]: Galapagos Conservancy, *Project Isabela* (Galapagos Conservancy, n.d.).
-[^18]: Galapagos Conservation Trust, *Isabela: Island Overview* (Galapagos Conservation Trust, n.d.).
-[^19]: Galapagos Conservancy, *Project Pinzón* (Galapagos Conservancy, n.d.).
-[^20]: Galapagos Conservation Trust, *Pinzón Island Restoration* (Galapagos Conservation Trust, n.d.).
-[^21]: Council of Agriculture, *Executive Yuan (Taiwan), Directions on the Disposal of the Fins of the Shark Catches of Fishing Vessels* (January 19, 2012).
-[^22]: In First for Asia, *Taiwan to Ban Shark Finning* (TIME, 2011).
-[^23]: WildAid, *Evidence of Decline in Shark Fin Demand: China* (WildAid, August 2014).
-[^24]: UNESCO World Heritage Centre, *Galápagos Islands: State of Conservation, 2001* (UNESCO, n.d.).
-[^25]: Cedre, *Jessica* (Centre of Documentation, Research and Experimentation on Accidental Water Pollution, n.d.).
-[^26]: M. Verónica Toral-Granda, *The Use of Calcareous Spicules for the Identification of the Galápagos Sea Cucumber Isostichopus fuscus on the International Market* (SPC Beche-de-mer Information Bulletin 22, July 2005), pp. 3–5.
-[^27]: Castrejón Mauricioa, Viteri Cesarb, Moreno Jersonb, Vera Marianab, and Luis Suárez, *Galapagos Islands, Ecuador: Improving the Spiny Lobster Fishery in the Galapagos Marine Reserve* (Conservation International, January 2017), pp. 1-5.
-[^28]: John Potts, *Galapagos Tortoise: Where, When & How to Spot These Gentle Giants* (Happy Gringo Travel, n.d.).
-[^29]: Jerry Guo, *The Galápagos Islands Kiss Their Goat Problem Good* (Science, September 15, 2006), pp. 1567.
-[^30]: WildAid, *NGOs Call on Thai Government to Ban Shark Fin at Banquets* (WildAid, December 12, 2019).
+[^12]: Silvia Bor, *Chinese Vessel Crew Detained in Galápagos Marine Reserve Sentenced for Transport and Possession of Endangered Sharks* (WildAid, 2017).
+[^13]: Laurenne Schiller, Juan José Alava, Jack Grove, Günther Reck, and Daniel Pauly, *The demise of Darwin’s fishes: evidence of fishing down and illegal
+shark finning in the Galápagos Islands* (John Wiley & Sons, 2015), pp. 431–446.
+[^14]: Vishwanie Maharaj, *Complications of Designing Tenure Rights Programs for Highly Migratory Fisheries: Eastern Pacific Tropical Tuna Fisheries* (Food and Agriculture Organization of the United Nations, n.d.).
+[^15]: UNESCO World Heritage Centre, *Galápagos Islands: State of Conservation* (UNESCO, n.d.).
+[^16]: International Union for Conservation of Nature, *Thirteen World Heritage Sites Stay on Danger List* (IUCN, 2009).
+[^17]: UNESCO World Heritage Committee, *Decision 34 COM 7A.15: Galápagos Islands (Ecuador)* (UNESCO, 2010).
+[^18]: Galapagos Conservancy, *Project Isabela* (Galapagos Conservancy, n.d.).
+[^19]: Galapagos Conservation Trust, *Isabela: Island Overview* (Galapagos Conservation Trust, n.d.).
+[^20]: Galapagos Conservancy, *Project Pinzón* (Galapagos Conservancy, n.d.).
+[^21]: Galapagos Conservation Trust, *Pinzón Island Restoration* (Galapagos Conservation Trust, n.d.).
+[^22]: Council of Agriculture, *Executive Yuan (Taiwan), Directions on the Disposal of the Fins of the Shark Catches of Fishing Vessels* (January 19, 2012).
+[^23]: In First for Asia, *Taiwan to Ban Shark Finning* (TIME, 2011).
+[^24]: WildAid, *Evidence of Decline in Shark Fin Demand: China* (WildAid, 2014).
+[^25]: UNESCO World Heritage Centre, *Galápagos Islands: State of Conservation, 2001* (UNESCO, n.d.).
+[^26]: Cedre, *Jessica* (Centre of Documentation, Research and Experimentation on Accidental Water Pollution, n.d.).
+[^27]: M. Verónica Toral-Granda, *The Use of Calcareous Spicules for the Identification of the Galápagos Sea Cucumber Isostichopus fuscus on the International Market* (SPC Beche-de-mer Information Bulletin 22, 2005), pp. 3–5.
+[^28]: Castrejón Mauricioa, Viteri Cesarb, Moreno Jersonb, Vera Marianab, and Luis Suárez, *Galapagos Islands, Ecuador: Improving the Spiny Lobster Fishery in the Galapagos Marine Reserve* (Conservation International, 2017), pp. 1-5.
+[^29]: John Potts, *Galapagos Tortoise: Where, When & How to Spot These Gentle Giants* (Happy Gringo Travel, n.d.).
+[^30]: Jerry Guo, *The Galápagos Islands Kiss Their Goat Problem Good* (Science, 2006), pp. 1567.
+[^31]: WildAid, *NGOs Call on Thai Government to Ban Shark Fin at Banquets* (WildAid, 2019).
