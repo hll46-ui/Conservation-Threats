@@ -12,7 +12,7 @@
    "type": "Feature",
    "properties": {
     "Name": "Quito, Ecuador",
-    "Description": "Seat of Ecuador's national government. It passed the 1998 Special Law and prosecuted the crew of the Chinese vessel Fu Yuan Yu Leng 999 in 2017.",
+    "Description": "As the capital of Ecuador, Quito holds Ecuador's national government. The government has collaborated with the international conservation organizations for funding, research, and decision making. This includes passing the 1998 Special Law and prosecuting violators such as in the case of the *Fu Yuan Yu Leng 999* in 2017.",
     "Type": "Connected",
     "Place_Type": "Horizontal",
     "Date": "1998-2019"
@@ -131,10 +131,10 @@
    "type": "Feature",
    "properties": {
     "Name": "Tokyo, Japan",
-    "Description": "Stands in for Japan's large seafood market and international demand for tuna.",
+    "Description": "This point marks Japanese fishing markets that fueled the seafood market and international demand for tuna. However, after the establishment of the GMR in 1998, there aren't any official records of Japanese fleets invading those bounds.",
     "Type": "Connected",
     "Place_Type": "Horizontal",
-    "Date": "1980-2000"
+    "Date": "1979-1998"
    },
    "geometry": {
     "type": "Point",
