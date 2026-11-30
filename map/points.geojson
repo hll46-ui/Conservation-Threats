@@ -266,8 +266,8 @@
   {
    "type": "Feature",
    "properties": {
-    "Name": "Galápagos World Heritage Site (In Danger)",
-    "Description": "UNESCO listed the islands as World Heritage in Danger from 2007 to 2010 over invasive species, migration, and tourism.",
+    "Name": "Galápagos National Park Directorate headquarters",
+    "Description": "UNESCO listed the islands as World Heritage in Danger from 2007 to 2010 over invasive species, migration, and tourism. This location marks the Galápagos National Park Directorate headquarters, the main administrative base on the islands responsible for managing park rules, biosecurity, and visitor access that contributed to the Galápagos' removal from the danger list in 2010.",
     "Type": "Within",
     "Place_Type": "Vertical",
     "Date": "2007"
@@ -275,8 +275,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -90.7537,
-     -0.2653
+     -90.30691664610356,
+     -0.7367297162475276
     ]
    }
   },
