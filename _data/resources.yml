@@ -195,7 +195,7 @@
   category: "Report"
   place: "Beijing, China"
   added_by: "Hannah Landman"
-  note: "WildAid's 2014 report on falling shark fin demand in China, including its Yao Ming public service announcements and a drop in sales reported by Guangzhou vendors."
+  note: "WildAid's 2014 report on China's falling shark fin demand, including its Yao Ming public service announcements and a drop in sales reported by Guangzhou vendors."
 
 
 - title: "Galápagos Islands: State of Conservation, 2001"
@@ -219,7 +219,7 @@
   category: "Journal Article"
   place: "The Galápagos"
   added_by: "Hannah Landman"
-  note: "A bulletin article on using microscopic spicules to identify processed Galápagos sea cucumbers in international markets, a tool for spotting illegal trade."
+  note: "An article on using microscopic spicules to identify processed Galápagos sea cucumbers in international markets, a tool for spotting illegal trade."
 
 
 - title: "Galapagos Islands, Ecuador: Improving the Spiny Lobster Fishery in the Galapagos Marine Reserve"
@@ -252,3 +252,11 @@
   place: "Eastern Asia"
   added_by: "Hannah Landman"
   note: "WildAid and a coalition of NGOs urge Thailand to stop serving shark fin at state banquets, pointing to China's ban as an example."
+
+- title: "The demise of Darwin’s fishes: evidence of fishing down and illegal
+shark finning in the Galápagos Islands"
+  url: "http://fishingdown.org/pdf/Schiller-et-al-Galapagos%20Islands-2014.pdf"
+  category: "Journal Article"
+  place: "Eastern Asia"
+  added_by: "Hannah Landman"
+  note: "An aquatic conservation journal article detailing the impact on specific species in the Galápagos by domestic and external fishing, mentioning Japan, Taiwan, and Korea."
