@@ -12,7 +12,7 @@
    "type": "Feature",
    "properties": {
     "Name": "Fishing: Guangzhou and Punta Pitt",
-    "Description": "Shark fin demand in Guangzhou. Symbolic, not a vessel route.",
+    "Description": "This line connects the Shark fin demand in Guangzhou markets to a point in the GMR where a Chinese reefer vessel was detained. As a reefer, this vessel collects catches from other fishing boats and transports the product, in this case, to the Guangzhou markets.",
     "Date": "1990-2017",
     "layer": "Fishing"
    },
@@ -34,8 +34,8 @@
    "type": "Feature",
    "properties": {
     "Name": "Fishing: Tokyo and Punta Pitt",
-    "Description": "Tuna demand in Tokyo. Symbolic, not a vessel route.",
-    "Date": "1980-2000",
+    "Description": "This line connects the Tuna demand in Tokyo to a point in the GMR where illegal international fishing has been recorded. Similar to the Chinese seafood markets, Tokyo was a point where the demand for tuna encouraged the exploitation of the GMR. However, after the 1998 Special Law, commercial tuna exploitation shifted from external to majorly domestic.",
+    "Date": "1979-1998",
     "layer": "Fishing"
    },
    "geometry": {
