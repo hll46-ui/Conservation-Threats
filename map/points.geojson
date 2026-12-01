@@ -14,8 +14,7 @@
     "Name": "Quito, Ecuador",
     "Description": "As the capital of Ecuador, Quito holds Ecuador's national government. The government has collaborated with the international conservation organizations for funding, research, and decision making. This includes passing the 1998 Special Law and prosecuting violators such as in the case of the *Fu Yuan Yu Leng 999* in 2017.",
     "Type": "Connected",
-    "Place_Type": "Horizontal",
-    "Date": "1998-2019"
+    "Date": "1998","End":"2019"
    },
    "geometry": {
     "type": "Point",
@@ -29,10 +28,9 @@
    "type": "Feature",
    "properties": {
     "Name": "Paris, France",
-    "Description": "Home of UNESCO's World Heritage Centre. It added the marine reserve to the World Heritage Site in 2001 and listed the islands as In Danger from 2007 to 2010.",
+    "Description": "This point marks the UNESCO's World Heritage Centre headquarters. This organization added the marine reserve to the World Heritage Site in 2001 and listed the islands as In Danger from 2007 to 2010.",
     "Type": "Connected",
-    "Place_Type": "Horizontal",
-    "Date": "2001, 2007-2010"
+    "Date": "2001"
    },
    "geometry": {
     "type": "Point",
@@ -46,9 +44,8 @@
    "type": "Feature",
    "properties": {
     "Name": "London, United Kingdom",
-    "Description": "Home of the Galápagos Conservation Trust, founded in 1995, which raises support abroad for conservation in the islands.",
+    "Description": "This point marks the Galápagos Conservation Trust, founded in 1995, which raises support abroad for conservation in the islands.",
     "Type": "Connected",
-    "Place_Type": "Horizontal",
     "Date": "1995"
    },
    "geometry": {
@@ -63,9 +60,8 @@
    "type": "Feature",
    "properties": {
     "Name": "Gland, Switzerland",
-    "Description": "Headquarters of the IUCN, which took part in UNESCO's 2007 assessment of threats to the islands.",
+    "Description": "This point marks the headquarters of the International Union for Conservation of Nature (IUCN), which took part in UNESCO's 2007 assessment of threats to the islands.",
     "Type": "Connected",
-    "Place_Type": "Horizontal",
     "Date": "2007"
    },
    "geometry": {
@@ -80,10 +76,9 @@
    "type": "Feature",
    "properties": {
     "Name": "Manta, Ecuador",
-    "Description": "Ecuador's main tuna port. It links mainland fishing to the islands' marine resources.",
+    "Description": "The Port of Manta is Ecuador's main tuna port though it's also a major port for multipurpose commercial, fishing, and cruises. Manta links mainland fishing to the islands' marine resources.",
     "Type": "Connected",
-    "Place_Type": "Horizontal",
-    "Date": "1990-2010"
+    "Date": "1990", "End": "2010"
    },
    "geometry": {
     "type": "Point",
@@ -97,10 +92,9 @@
    "type": "Feature",
    "properties": {
     "Name": "Guayaquil, Ecuador",
-    "Description": "Mainland port city and starting point for much of the migration and tourism travel to the islands in the 1980s to 2000s.",
+    "Description": "Guayaquil is Ecuador's closest province and largest city. In turn, the port of Guayaquil is a major starting point for much of the migration and tourism travel to the islands in the 1980s to 2000s.",
     "Type": "Connected",
-    "Place_Type": "Horizontal",
-    "Date": "1990-2010"
+    "Date": "1980", "End": "2002"
    },
    "geometry": {
     "type": "Point",
@@ -114,10 +108,9 @@
    "type": "Feature",
    "properties": {
     "Name": "Guangzhou, China",
-    "Description": "Major southern China market for shark fin. It stands in for international seafood demand that pressures the Galápagos.",
+    "Description": "Guangzhou is home to major southern Chinese markets for shark fin. Even after the Special Law of 1998, this demand has led to the discovery of Chinese fishing vessels taking sharks from the Galápagos' protected waters.",
     "Type": "Connected",
-    "Place_Type": "Horizontal",
-    "Date": "1990-2017"
+    "Date": "1990", "End": "2017"
    },
    "geometry": {
     "type": "Point",
@@ -133,8 +126,7 @@
     "Name": "Tokyo, Japan",
     "Description": "This point marks Japanese fishing markets that fueled the seafood market and international demand for tuna. However, after the establishment of the GMR in 1998, there aren't any official records of Japanese fleets invading those bounds.",
     "Type": "Connected",
-    "Place_Type": "Horizontal",
-    "Date": "1979-1998"
+    "Date": "1979", "End": "1998"
    },
    "geometry": {
     "type": "Point",
@@ -148,9 +140,8 @@
    "type": "Feature",
    "properties": {
     "Name": "Galápagos Marine Reserve",
-    "Description": "Created by the 1998 Special Law, it protects waters 40 nautical miles around the islands. It followed a smaller 1986 reserve.",
+    "Description": "Created by the 1998 Special Law, it protects waters 40 nautical miles around the islands. It followed a smaller 1986 reserve that extended only 15 nautical miles.",
     "Type": "Within",
-    "Place_Type": "Vertical",
     "Date": "1986"
    },
    "geometry": {
@@ -165,10 +156,9 @@
    "type": "Feature",
    "properties": {
     "Name": "Puerto Ayora, Santa Cruz Island",
-    "Description": "Fishermen protested fishing limits here from 1994 to 2004. They occupied park facilities, killed giant tortoises, and blockaded the Charles Darwin Research Station.",
+    "Description": "Local fishermen protested fishing limits across the islands but especially around the more populated area, Puerto Ayora, from 1994 to 2004. They occupied park facilities, killed giant tortoises, and blockaded the Charles Darwin Research Station.",
     "Type": "Within",
-    "Place_Type": "Vertical",
-    "Date": "1994-2004"
+    "Date": "1994", "End": "2004"
    },
    "geometry": {
     "type": "Point",
@@ -182,9 +172,8 @@
    "type": "Feature",
    "properties": {
     "Name": "Seymour Airport, Baltra Island",
-    "Description": "Main entry point from the mainland. The 1998 Special Law added residency and migration controls to limit population growth and protect the islands.",
+    "Description": "The Seymour Airport serves as another main entry point from the mainland. The 1998 Special Law added residency and migration controls to limit population growth and protect the islands.",
     "Type": "Within",
-    "Place_Type": "Vertical",
     "Date": "1998"
    },
    "geometry": {
@@ -199,10 +188,9 @@
    "type": "Feature",
    "properties": {
     "Name": "Isabela Island",
-    "Description": "Site of Project Isabela (1997 to 2006), which removed goats and other invasive mammals from northern Isabela, Santiago, and Pinta.",
+    "Description": "This marks Isabela Island, the site of Project Isabela (1997 to 2006), which removed goats and other invasive mammals from northern Isabela, Santiago, and Pinta.",
     "Type": "Within",
-    "Place_Type": "Vertical",
-    "Date": "1997-2006"
+    "Date": "1997", "End": "2006"
    },
    "geometry": {
     "type": "Point",
@@ -216,9 +204,8 @@
    "type": "Feature",
    "properties": {
     "Name": "Schiavoni Reef, San Cristóbal Island",
-    "Description": "The tanker Jessica ran aground here in January 2001 and spilled diesel and bunker fuel near Puerto Baquerizo Moreno.",
+    "Description": "The tanker Jessica shipwrecked here in January 2001 and spilled diesel and bunker fuel near Puerto Baquerizo Moreno, polluting the waters and harming the wildlife.",
     "Type": "Within",
-    "Place_Type": "Vertical",
     "Date": "2001"
    },
    "geometry": {
@@ -235,7 +222,6 @@
     "Name": "Galápagos World Heritage Site (Marine Reserve)",
     "Description": "UNESCO extended the World Heritage Site to include the Galápagos Marine Reserve in 2001.",
     "Type": "Within",
-    "Place_Type": "Vertical",
     "Date": "2001"
    },
    "geometry": {
@@ -250,9 +236,8 @@
    "type": "Feature",
    "properties": {
     "Name": "San Cristóbal Airport, San Cristóbal Island",
-    "Description": "One of two commercial airports in the islands, with Seymour. Both are regulated by the biosecurity agency ABG, created in 2012.",
+    "Description": "San Cristóbal Airport is one of two commercial airports in the islands, along with Seymour. Both are regulated by the biosecurity agency ABG, which was created in 2012 to protect the islands ecosystem from biological threats such as invasive species.",
     "Type": "Within",
-    "Place_Type": "Vertical",
     "Date": "2003"
    },
    "geometry": {
@@ -270,7 +255,7 @@
     "Description": "UNESCO listed the islands as World Heritage in Danger from 2007 to 2010 over invasive species, migration, and tourism. This location marks the Galápagos National Park Directorate headquarters, the main administrative base on the islands responsible for managing park rules, biosecurity, and visitor access that contributed to the Galápagos' removal from the danger list in 2010.",
     "Type": "Within",
     "Place_Type": "Vertical",
-    "Date": "2007"
+    "Date": "2007", "End": "2010"
    },
    "geometry": {
     "type": "Point",
@@ -284,10 +269,9 @@
    "type": "Feature",
    "properties": {
     "Name": "Pinzón Island",
-    "Description": "Site of Project Pinzón (2012 to 2014), which removed invasive black rats from the island. Wild-born tortoise hatchlings followed in 2014, the first in over a century.",
+    "Description": "This marks Pinzón Island, the site of Project Pinzón (2012 to 2014), which removed invasive black rats from the island. In 2014, following their efforts, the first wild-born tortoise hatchlings in over a century were observed.",
     "Type": "Within",
-    "Place_Type": "Vertical",
-    "Date": "2012-2014"
+    "Date": "2012", "End": "2014"
    },
    "geometry": {
     "type": "Point",
@@ -301,10 +285,9 @@
    "type": "Feature",
    "properties": {
     "Name": "Punta Pitt, San Cristóbal Island",
-    "Description": "The Chinese vessel Fu Yuan Yu Leng 999 was detained about 12 miles north of here in August 2017 carrying 7,639 sharks.",
+    "Description": "The Chinese vessel Fu Yuan Yu Leng 999 was detained by the Ecuadorian navy about 12 miles north of this point in August 2017 carrying 7,639 sharks, including numerous threatened and endangered species.",
     "Type": "Within",
-    "Place_Type": "Vertical",
-    "Date": "2015-2019"
+    "Date": "2015", "End": "2019"
    },
    "geometry": {
     "type": "Point",
@@ -318,10 +301,9 @@
    "type": "Feature",
    "properties": {
     "Name": "The Galápagos Islands",
-    "Description": "Volcanic archipelago in the Pacific, about 1,000 km west of mainland Ecuador. It is a province of Ecuador.",
+    "Description": "The Galápagos Islands are a volcanic archipelago in the Pacific, about 1,000 km or 600 mi west of mainland Ecuador. It is a province of Ecuador.",
     "Type": "Within",
-    "Place_Type": "Vertical",
-    "Date": "1979-2019"
+    "Date": "1979", "End": "2019"
    },
    "geometry": {
     "type": "Point",
@@ -335,9 +317,8 @@
    "type": "Feature",
    "properties": {
     "Name": "Taiwan",
-    "Description": "Adopted rules against shark finning at sea in 2012, reported as the first Asian government to do so.",
+    "Description": "In response to the demand for shark fins in many East Asian fish markets, Taiwan became the first Asian government to adopted rules against shark finning at sea in 2012.",
     "Type": "Connected",
-    "Place_Type": "Horizontal",
     "Date": "2012"
    },
    "geometry": {
@@ -352,10 +333,9 @@
    "type": "Feature",
    "properties": {
     "Name": "Beijing, China",
-    "Description": "WildAid public service announcements with Yao Ming urged people to give up shark fin soup (2006 campaign).",
+    "Description": "Across China but with particular video and billboard marketing in Beijing, WildAid public service announcements with Yao Ming urged people to give up shark fin soup as part of their 2006 campaign.",
     "Type": "Connected",
-    "Place_Type": "Horizontal",
-    "Date": "2006, 2009-2011"
+    "Date": "2006", "End": "2011"
    },
    "geometry": {
     "type": "Point",
