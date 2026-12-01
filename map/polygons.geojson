@@ -84,7 +84,7 @@
    "type": "Feature",
    "properties": {
     "Name": "Mainland Ecuador",
-    "Date": "1980-2019",
+    "Date": "1979", "End": "2019",
     "Description": "Mainland Ecuador is home to the national government, ports, and fishing industry. Though the government is roughly 600 miles away, it is responsible for important decisions regarding migration, policy, and domestic fishing linked to the islands.",
     "Type": "Cluster"
    },
@@ -180,7 +180,7 @@
    "type": "Feature",
    "properties": {
     "Name": "Eastern Asia",
-    "Date": "1980-2019",
+    "Date": "1979", "End": "2019",
     "Description": "The following region includes points that represent international seafood markets and shark fin demand that source a portion of their product from the islands. This cluster also includes international efforts to combat this demand including shifts in policy and attitudes toward shark fin.",
     "Type": "Cluster"
    },
@@ -280,7 +280,7 @@
    "type": "Feature",
    "properties": {
     "Name": "Western Europe",
-    "Date": "1980-2019",
+    "Date": "1979", "End": "2019",
     "Description": "This region is home to the vital conservation and oversight organizations that have had direct impacts on the Galápagos' conservation policies and research: UNESCO, the IUCN, and the Galápagos Conservation Trust.",
     "Type": "Cluster"
    },
