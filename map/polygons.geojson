@@ -12,7 +12,7 @@
    "type": "Feature",
    "properties": {
     "Name": "The Galápagos Islands",
-    "Date": "1979-2019",
+    "Date": "1979", "End": "2019",
     "Description": "Volcanic archipelago in the Pacific and a province of Ecuador.",
     "Type": "Cluster"
    },
