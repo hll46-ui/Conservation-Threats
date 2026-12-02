@@ -157,7 +157,7 @@ If you're interested in continuing to learn about the Galápagos' rich history a
 <br>
 
 <div markdown="1" style="display: none;">
-[^27] [^28] [^29] [^30] [^31] 
+[^21] [^27] [^28] [^29] [^30] [^31] 
 </div>
 
 [^1]: Jimmy Martínez-Ortiz, Alexandre M. Aires-da-Silva, Cleridy E. Lennert-Cody, and Mark N. Maunder, *The Ecuadorian Artisanal Fishery for Large Pelagics: Species Composition and Spatio-Temporal Dynamics* (PLOS ONE, 2015).
@@ -180,6 +180,7 @@ If you're interested in continuing to learn about the Galápagos' rich history a
 [^18]: Galapagos Conservancy, *Project Isabela* (Galapagos Conservancy, n.d.).
 [^19]: Galapagos Conservation Trust, *Isabela: Island Overview* (Galapagos Conservation Trust, n.d.).
 [^20]: Galapagos Conservancy, *Project Pinzón* (Galapagos Conservancy, n.d.).
+
 [^21]: Galapagos Conservation Trust, *Pinzón Island Restoration* (Galapagos Conservation Trust, n.d.).
 [^22]: Council of Agriculture, *Executive Yuan (Taiwan), Directions on the Disposal of the Fins of the Shark Catches of Fishing Vessels* (January 19, 2012).
 [^23]: In First for Asia, *Taiwan to Ban Shark Finning* (TIME, 2011).
