@@ -56,7 +56,7 @@
    "type": "Feature",
    "properties": {
     "Name": "Domestic Fishing: Manta and Puerto Ayora",
-    "Description": "Mainland fishing economy tied to the fishing-limit protests.",
+    "Description": "This line connects the mainland fishing economy, represented by the port of Manta, to the fishing-limit protests around Puerto Ayora. This port fueled extensive fishing around the Galápagos which harmed the livelihoods of fishermen on the islands, contributing to their protests.",
     "Date": "1994", "End": "2004",
     "layer": "Domestic fishing"
    },
@@ -78,7 +78,7 @@
    "type": "Feature",
    "properties": {
     "Name": "Tourism: Guayaquil and Seymour Airport",
-    "Description": "Common mainland route for tourists and migrants, where biosecurity matters.",
+    "Description": "This line represents a common mainland route for tourists and migrants. As the most populated city in Ecuador, many people moved from Guayaquil to the islands which becomes a biosecurity treat. Facilities on the island such as the Seymour Airport, function as a checkpoint to protect the wildlife and ecosystem from invasive species or other threats.",
     "Date": "1979", "End": "1998",
     "layer": "Tourism"
    },
@@ -100,7 +100,7 @@
    "type": "Feature",
    "properties": {
     "Name": "Governing: Quito and Seymour Airport",
-    "Description": "The national government passed the 1998 Special Law.",
+    "Description": "The national government, majorly in Quito, passed the 1998 Special Law. This legislation enacted numerous changes to travel and life in the Galápagos including establishing the Inspection and Quarantine System (SICGAL) to control invasive species. The law also controlled travel and residency including adding a tax on tourists and detailing specific uses for that money to upkeep the islands.",
     "Date": "1998",
     "layer": "Governing"
    },
@@ -122,7 +122,7 @@
    "type": "Feature",
    "properties": {
     "Name": "Governing: Quito and the Marine Reserve",
-    "Description": "The national government created the marine reserve in 1998.",
+    "Description": "The national government, majorly in Quito, passed the 1998 Special Law which officially established the Galápagos Marine Reserve (GMR) including specific bounds and protections for those waters.",
     "Date": "1998",
     "layer": "Governing"
    },
