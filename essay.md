@@ -157,7 +157,9 @@ If you're interested in continuing to learn about the Galápagos' rich history a
 <br>
 
 <div markdown="1" style="display: none;">
-[^27] [^28] [^29] [^30] [^31] 
+[^14] [^15] [^16] [^17] [^18] [^19] [^20] [^21]
+[^22] [^23] [^24] [^25] [^26] [^27] [^28] [^29]
+[^30] [^31] 
 </div>
 
 [^1]: Jimmy Martínez-Ortiz, Alexandre M. Aires-da-Silva, Cleridy E. Lennert-Cody, and Mark N. Maunder, *The Ecuadorian Artisanal Fishery for Large Pelagics: Species Composition and Spatio-Temporal Dynamics* (PLOS ONE, 2015).
