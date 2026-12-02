@@ -79,7 +79,7 @@
    "properties": {
     "Name": "Tourism: Guayaquil and Seymour Airport",
     "Description": "Common mainland route for tourists and migrants, where biosecurity matters.",
-    "Date": "1979-1998"
+    "Date": "1979-1998",
     "layer": "Tourism"
    },
    "geometry": {
