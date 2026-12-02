@@ -164,7 +164,7 @@ If you're interested in continuing to learn about the Galápagos' rich history a
 
 [^1]: Jimmy Martínez-Ortiz, Alexandre M. Aires-da-Silva, Cleridy E. Lennert-Cody, and Mark N. Maunder, *The Ecuadorian Artisanal Fishery for Large Pelagics: Species Composition and Spatio-Temporal Dynamics* (PLOS ONE, 2015).
 
-[^2]: MIT 12.000 Student Research Team, *The Special Law of Galápagos* (Massachusetts Institute of Technology, 2008).
+[^2]: UNESCO World Heritage Committee, *Special Regime Law for the Preservation and Sustainable Development of the Province of Galápagos (5 March 1998)* (UNESCO, 1998).
 
 [^3]: Galapagos Conservation Trust, *30 Years of Galapagos Conservation Trust* (Galapagos Conservation Trust, 2025).
 
@@ -178,7 +178,7 @@ If you're interested in continuing to learn about the Galápagos' rich history a
 
 [^8]: Tyler D. Eddy, Alan M. Friedlander, and Pelayo Salinas de León, *Ecosystem Effects of Fishing and El Niño at the Galápagos Marine Reserve* (PeerJ, 2019).
 
-[^9]: UNESCO World Heritage Committee, *Decision 25 COM XB: Galápagos Islands* [Extension to Include the Galápagos Marine Reserve] (UNESCO, 2001).
+[^9]: UNESCO World Heritage Committee, *Decision 25 COM XB: Galápagos Islands [Extension to Include the Galápagos Marine Reserve] (Ecuador)* (UNESCO, 2001).
 
 [^10]: Renato Cáceres, Jeremy Pittman, Mauricio Castrejón, and Peter Deadman, *The Evolution of Polycentric Governance in the Galapagos Small-Scale Fishing Sector* (Environmental Management, 2022).
 
