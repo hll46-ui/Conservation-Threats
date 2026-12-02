@@ -164,7 +164,7 @@ If you're interested in continuing to learn about the Galápagos' rich history a
 
 [^1]: Jimmy Martínez-Ortiz, Alexandre M. Aires-da-Silva, Cleridy E. Lennert-Cody, and Mark N. Maunder, *The Ecuadorian Artisanal Fishery for Large Pelagics: Species Composition and Spatio-Temporal Dynamics* (PLOS ONE, 2015).
 
-[^2]: UNESCO World Heritage Committee, *Special Regime Law for the Preservation and Sustainable Development of the Province of Galápagos (5 March 1998)* (UNESCO, 1998).
+[^2]: UNESCO World Heritage Committee, *Special Regime Law for the Preservation and Sustainable Development of the Province of Galápagos (5 March 1998)* (UNESCO, 1998), p. 1-32.
 
 [^3]: Galapagos Conservation Trust, *30 Years of Galapagos Conservation Trust* (Galapagos Conservation Trust, 2025).
 
@@ -178,7 +178,7 @@ If you're interested in continuing to learn about the Galápagos' rich history a
 
 [^8]: Tyler D. Eddy, Alan M. Friedlander, and Pelayo Salinas de León, *Ecosystem Effects of Fishing and El Niño at the Galápagos Marine Reserve* (PeerJ, 2019).
 
-[^9]: UNESCO World Heritage Committee, *Decision 25 COM XB: Galápagos Islands [Extension to Include the Galápagos Marine Reserve] (Ecuador)* (UNESCO, 2001).
+[^9]: UNESCO World Heritage Committee, *Decision 25 COM XB: Galápagos Islands [Extension to Include the Galápagos Marine Reserve] (Ecuador)* (UNESCO, 2001), p. 28.
 
 [^10]: Renato Cáceres, Jeremy Pittman, Mauricio Castrejón, and Peter Deadman, *The Evolution of Polycentric Governance in the Galapagos Small-Scale Fishing Sector* (Environmental Management, 2022).
 
@@ -186,7 +186,7 @@ If you're interested in continuing to learn about the Galápagos' rich history a
 
 [^12]: Silvia Bor, *Chinese Vessel Crew Detained in Galápagos Marine Reserve Sentenced for Transport and Possession of Endangered Sharks* (WildAid, 2017).
 
-[^13]: Laurenne Schiller, Juan José Alava, Jack Grove, Günther Reck, and Daniel Pauly, *The demise of Darwin’s fishes: evidence of fishing down and illegal shark finning in the Galápagos Islands* (John Wiley & Sons, 2015), pp. 431–446.
+[^13]: Laurenne Schiller, Juan José Alava, Jack Grove, Günther Reck, and Daniel Pauly, *The demise of Darwin’s fishes: evidence of fishing down and illegal shark finning in the Galápagos Islands* (John Wiley & Sons, 2015), p. 431–446.
 
 [^14]: Vishwanie Maharaj, *Complications of Designing Tenure Rights Programs for Highly Migratory Fisheries: Eastern Pacific Tropical Tuna Fisheries* (Food and Agriculture Organization of the United Nations, n.d.).
 
@@ -214,12 +214,12 @@ If you're interested in continuing to learn about the Galápagos' rich history a
 
 [^26]: Cedre, *Jessica* (Centre of Documentation, Research and Experimentation on Accidental Water Pollution, n.d.).
 
-[^27]: M. Verónica Toral-Granda, *The Use of Calcareous Spicules for the Identification of the Galápagos Sea Cucumber Isostichopus fuscus on the International Market* (SPC Beche-de-mer Information Bulletin 22, 2005), pp. 3–5.
+[^27]: M. Verónica Toral-Granda, *The Use of Calcareous Spicules for the Identification of the Galápagos Sea Cucumber Isostichopus fuscus on the International Market* (SPC Beche-de-mer Information Bulletin 22, 2005), p. 3–5.
 
-[^28]: Castrejón Mauricioa, Viteri Cesarb, Moreno Jersonb, Vera Marianab, and Luis Suárez, *Galapagos Islands, Ecuador: Improving the Spiny Lobster Fishery in the Galapagos Marine Reserve* (Conservation International, 2017), pp. 1-5.
+[^28]: Castrejón Mauricioa, Viteri Cesarb, Moreno Jersonb, Vera Marianab, and Luis Suárez, *Galapagos Islands, Ecuador: Improving the Spiny Lobster Fishery in the Galapagos Marine Reserve* (Conservation International, 2017), p. 1-5.
 
 [^29]: John Potts, *Galapagos Tortoise: Where, When & How to Spot These Gentle Giants* (Happy Gringo Travel, n.d.).
 
-[^30]: Jerry Guo, *The Galápagos Islands Kiss Their Goat Problem Good* (Science, 2006), pp. 1567.
+[^30]: Jerry Guo, *The Galápagos Islands Kiss Their Goat Problem Good* (Science, 2006), p. 1567.
 
 [^31]: WildAid, *NGOs Call on Thai Government to Ban Shark Fin at Banquets* (WildAid, 2019).
