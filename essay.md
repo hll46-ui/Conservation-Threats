@@ -146,7 +146,7 @@ One limitation of my map is that it cannot show the full extent of environmental
 </table>
 Additionally, some points represent general locations rather than exact boundaries. As previously stated, the international organizations are represented by their headquarters, even though their conservation work takes place elsewhere, and their lines simplify complicated economic relationships involving multiple countries, industries, and fishing fleets. The vertical and horizontal categories also simplify to existence of the islands especially considering the surrounding protected waters are included as a vertical place. As conservation policies developed, the islands borders changed, which means that my main place actually expands as my map progresses due to the 1998 Special Law and UNESCO’s World Heritage Site updates.
 <br clear="all">
-
+<br>
 Finally, Ecuador's official language is Spanish, so many pieces of legislation are written in Spanish. Unfortunately, I am not fluent in Spanish and do not have the resources at this time to translate a large number of documents. As a result, the sources I used are limited to those with English translations or those written for English-speaking audiences.
 
 ## Summary
