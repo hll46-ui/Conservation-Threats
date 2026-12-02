@@ -13,7 +13,7 @@
    "properties": {
     "Name": "Fishing: Guangzhou and Punta Pitt",
     "Description": "This line connects the Shark fin demand in Guangzhou markets to a point in the GMR where a Chinese reefer vessel was detained. As a reefer, this vessel collects catches from other fishing boats and transports the product, in this case, to the Guangzhou markets.",
-    "Date": "1990", "End": "2017",
+    "Date": "1990-2017",
     "layer": "Fishing"
    },
    "geometry": {
@@ -35,7 +35,7 @@
    "properties": {
     "Name": "Fishing: Tokyo and Punta Pitt",
     "Description": "This line connects the Tuna demand in Tokyo to a point in the GMR where illegal international fishing has been recorded. Similar to the Chinese seafood markets, Tokyo was a point where the demand for tuna encouraged the exploitation of the GMR. However, after the 1998 Special Law, commercial tuna exploitation shifted from external to majorly domestic.",
-    "Date": "1979", "End": "1998",
+    "Date": "1979-1998",
     "layer": "Fishing"
    },
    "geometry": {
@@ -57,7 +57,7 @@
    "properties": {
     "Name": "Domestic Fishing: Manta and Puerto Ayora",
     "Description": "Mainland fishing economy tied to the fishing-limit protests.",
-    "Date": "1994", "End": "2004",
+    "Date": "1994-2004",
     "layer": "Domestic fishing"
    },
    "geometry": {
@@ -79,7 +79,7 @@
    "properties": {
     "Name": "Tourism: Guayaquil and Seymour Airport",
     "Description": "Common mainland route for tourists and migrants, where biosecurity matters.",
-    "Date": "1979", "End": "1998"
+    "Date": "1979-1998"
     "layer": "Tourism"
    },
    "geometry": {
@@ -145,7 +145,7 @@
    "properties": {
     "Name": "Conservation: London and Isabela Island",
     "Description": "The Galápagos Conservation Trust supported Project Isabela.",
-    "Date": "1997", "End": "2006",
+    "Date": "1997-2006",
     "layer": "Conservation support"
    },
    "geometry": {
@@ -167,7 +167,7 @@
    "properties": {
     "Name": "Conservation: London and Pinzón Island",
     "Description": "The Galápagos Conservation Trust lists Pinzón's restoration among its projects.",
-    "Date": "2012", "End": "2014",
+    "Date": "2012-2014",
     "layer": "Conservation support"
    },
    "geometry": {
