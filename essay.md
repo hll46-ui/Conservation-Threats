@@ -178,7 +178,7 @@ If you're interested in continuing to learn about the Galápagos' rich history a
 
 [^8]: Tyler D. Eddy, Alan M. Friedlander, and Pelayo Salinas de León, *Ecosystem Effects of Fishing and El Niño at the Galápagos Marine Reserve* (PeerJ, 2019).
 
-[^9]: UNESCO World Heritage Committee, *Decision 25 COM XB: Galápagos Islands [Extension to Include the Galápagos Marine Reserve] (Ecuador)* (UNESCO, 2001), p. 28 & 50.
+[^9]: UNESCO World Heritage Committee, *Decision 25 COM XB: Galápagos Islands [Extension to Include the Galápagos Marine Reserve] (Ecuador)* (UNESCO, 2001), p. 28, 50, & 116-117.
 
 [^10]: Renato Cáceres, Jeremy Pittman, Mauricio Castrejón, and Peter Deadman, *The Evolution of Polycentric Governance in the Galapagos Small-Scale Fishing Sector* (Environmental Management, 2022).
 
