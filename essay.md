@@ -106,7 +106,7 @@ UNESCO first recognized the Galápagos as a World Heritage Site in 1978 and adde
     </td>
   </tr>
 </table>
-The Galápagos Conservation Trust, established in London in 1995, is another horizontal place; it is a charity that raises support abroad for conservation in the islands. [^3] My map connects London to two restoration projects, which are vertical places because their results occurred on particular islands within the Galápagos. Project Isabela, initiated in 1997 and completed in 2006, set out to remove introduced goats, pigs, and donkeys from northern Isabela, Santiago, and Pinta, after goats had destroyed the vegetation and tortoise habitat on Alcedo Volcano. [^18] GCT was one of several organizations that supported this project. [^19] Project Pinzón followed, to respond to the introduction of black rats that had prevented Pinzón giant tortoise hatchlings from surviving for roughly a century. In December 2012, the Galápagos National Park Directorate, Island Conservation, and other partners eradicated the rats, and in December 2014 researchers found the first surviving wild hatchlings in more than 100 years. [^20] GCT lists the Pinzón island's restoration among its many projects. [^20] Together, these projects show how specific application of scientific research, international funding, and Ecuadorian conservation enforcement have helped restore damaged ecosystems on the islands.
+The Galápagos Conservation Trust, established in London in 1995, is another horizontal place; it is a charity that raises support abroad for conservation in the islands. [^3] My map connects London to two restoration projects, which are vertical places because their results occurred on particular islands within the Galápagos. Project Isabela, initiated in 1997 and completed in 2006, set out to remove introduced goats, pigs, and donkeys from northern Isabela, Santiago, and Pinta, after goats had destroyed the vegetation and tortoise habitat on Alcedo Volcano. [^18] GCT was one of several organizations that supported this project. [^19] Project Pinzón followed, to respond to the introduction of black rats that had prevented Pinzón giant tortoise hatchlings from surviving for roughly a century. In December 2012, the Galápagos National Park Directorate, Island Conservation, and other partners eradicated the rats, and in December 2014 researchers found the first surviving wild hatchlings in more than 100 years. [^20] GCT lists the Pinzón island's restoration among its many projects. [^21] Together, these projects show how specific application of scientific research, international funding, and Ecuadorian conservation enforcement have helped restore damaged ecosystems on the islands.
 <br clear="all">
 <div style="float: right; width: 250px; margin-left: 20px; margin-bottom: 10px;">
   <div style="margin-bottom: 15px; text-align: center;">
@@ -159,7 +159,7 @@ If you're interested in continuing to learn about the Galápagos' rich history a
 <br>
 
 <div markdown="1" style="display: none;">
-[^21] [^26] [^27] [^28] [^29] [^30] [^31] 
+[^26] [^27] [^28] [^29] [^30] [^31] 
 </div>
 
 [^1]: Jimmy Martínez-Ortiz, Alexandre M. Aires-da-Silva, Cleridy E. Lennert-Cody, and Mark N. Maunder, *The Ecuadorian Artisanal Fishery for Large Pelagics: Species Composition and Spatio-Temporal Dynamics* (PLOS ONE, 2015).
