@@ -134,6 +134,7 @@ Individual points were selected based on their historical importance and their a
 
 One limitation of my map is that it cannot show the full extent of environmental damage caused by human activity. The fishing lines represent international demand, but they cannot show the exact routes taken by vessels or how long those vessels remained within protected waters. The Jessica oil spill is another example of an event that a single point cannot fully represent. The tanker shipwrecked in January 2001 at the entrance to the port of Puerto Baquerizo Moreno on San Cristóbal, carrying about 160,000 gallons of diesel and 80,000 gallons of bunker fuel, according to UNESCO's records. [^25] The spill did not stay near the wreck. Slicks threatened Santa Cruz and Isabela, and the largest numbers of affected animals were reported on San Cristóbal and Santa Fe. [^26]
 <br>
+
 <table style="float: right; width: auto; margin-left: 20px; margin-bottom: 10px;">
   <tr>
     <td align="center" style="max-width: 250px;">
@@ -145,6 +146,7 @@ One limitation of my map is that it cannot show the full extent of environmental
 </table>
 Additionally, some points represent general locations rather than exact boundaries. As previously stated, the international organizations are represented by their headquarters, even though their conservation work takes place elsewhere, and their lines simplify complicated economic relationships involving multiple countries, industries, and fishing fleets. The vertical and horizontal categories also simplify to existence of the islands especially considering the surrounding protected waters are included as a vertical place. As conservation policies developed, the islands borders changed, which means that my main place actually expands as my map progresses due to the 1998 Special Law and UNESCO’s World Heritage Site updates.
 <br clear="all">
+
 Finally, Ecuador's official language is Spanish, so many pieces of legislation are written in Spanish. Unfortunately, I am not fluent in Spanish and do not have the resources at this time to translate a large number of documents. As a result, the sources I used are limited to those with English translations or those written for English-speaking audiences.
 
 ## Summary
@@ -161,34 +163,63 @@ If you're interested in continuing to learn about the Galápagos' rich history a
 </div>
 
 [^1]: Jimmy Martínez-Ortiz, Alexandre M. Aires-da-Silva, Cleridy E. Lennert-Cody, and Mark N. Maunder, *The Ecuadorian Artisanal Fishery for Large Pelagics: Species Composition and Spatio-Temporal Dynamics* (PLOS ONE, 2015).
+
 [^2]: MIT 12.000 Student Research Team, *The Special Law of Galápagos* (Massachusetts Institute of Technology, 2008).
+
 [^3]: Galapagos Conservation Trust, *30 Years of Galapagos Conservation Trust* (Galapagos Conservation Trust, 2025).
+
 [^4]: Alex Bellos, *Galapagos Turmoil: Tortoises Dragged into Fishing War* (The Guardian, 2000). 
+
 [^5]: Douglas Jehl Schemo, *Galapagos Islands Journal: Homo Sapiens at War on Darwin’s Peaceful Isles* (The New York Times, 1995). 
+
 [^6]: Jim Wyss, *Turmoil in Paradise: Galapagos Fishermen Revolt Against Strict Quota on Lobster* (San Francisco Chronicle, 2000).
+
 [^7]: Andrés Pazmiño, *Silvia Serrao-Neumann, and Darryl Low Choy, Towards Comprehensive Policy Integration for the Sustainability of Small Islands: A Landscape-Scale Planning Approach for the Galápagos Islands* (Sustainability, 2018).
+
 [^8]: Tyler D. Eddy, Alan M. Friedlander, and Pelayo Salinas de León, *Ecosystem Effects of Fishing and El Niño at the Galápagos Marine Reserve* (PeerJ, 2019).
+
 [^9]: UNESCO World Heritage Committee, *Decision 25 COM XB: Galápagos Islands* [Extension to Include the Galápagos Marine Reserve] (UNESCO, 2001).
+
 [^10]: Renato Cáceres, Jeremy Pittman, Mauricio Castrejón, and Peter Deadman, *The Evolution of Polycentric Governance in the Galapagos Small-Scale Fishing Sector* (Environmental Management, 2022).
+
 [^11]: Elisa Bonaccorso et al., *International Fisheries Threaten Globally Endangered Sharks in the Eastern Tropical Pacific Ocean: The Case of the Fu Yuan Yu Leng 999 Reefer Vessel Seized Within the Galápagos Marine Reserve* (Scientific Reports, 2021).
+
 [^12]: Silvia Bor, *Chinese Vessel Crew Detained in Galápagos Marine Reserve Sentenced for Transport and Possession of Endangered Sharks* (WildAid, 2017).
+
 [^13]: Laurenne Schiller, Juan José Alava, Jack Grove, Günther Reck, and Daniel Pauly, *The demise of Darwin’s fishes: evidence of fishing down and illegal shark finning in the Galápagos Islands* (John Wiley & Sons, 2015), pp. 431–446.
+
 [^14]: Vishwanie Maharaj, *Complications of Designing Tenure Rights Programs for Highly Migratory Fisheries: Eastern Pacific Tropical Tuna Fisheries* (Food and Agriculture Organization of the United Nations, n.d.).
+
 [^15]: UNESCO World Heritage Centre, *Galápagos Islands: State of Conservation* (UNESCO, n.d.).
+
 [^16]: International Union for Conservation of Nature, *Thirteen World Heritage Sites Stay on Danger List* (IUCN, 2009).
+
 [^17]: UNESCO World Heritage Committee, *Decision 34 COM 7A.15: Galápagos Islands (Ecuador)* (UNESCO, 2010).
+
 [^18]: Galapagos Conservancy, *Project Isabela* (Galapagos Conservancy, n.d.).
+
 [^19]: Galapagos Conservation Trust, *Isabela: Island Overview* (Galapagos Conservation Trust, n.d.).
+
 [^20]: Galapagos Conservancy, *Project Pinzón* (Galapagos Conservancy, n.d.).
 
 [^21]: Galapagos Conservation Trust, *Pinzón Island Restoration* (Galapagos Conservation Trust, n.d.).
+
 [^22]: Council of Agriculture, *Executive Yuan (Taiwan), Directions on the Disposal of the Fins of the Shark Catches of Fishing Vessels* (January 19, 2012).
+
 [^23]: In First for Asia, *Taiwan to Ban Shark Finning* (TIME, 2011).
+
 [^24]: WildAid, *Evidence of Decline in Shark Fin Demand: China* (WildAid, 2014).
+
 [^25]: UNESCO World Heritage Centre, *Galápagos Islands: State of Conservation, 2001* (UNESCO, n.d.).
+
 [^26]: Cedre, *Jessica* (Centre of Documentation, Research and Experimentation on Accidental Water Pollution, n.d.).
+
 [^27]: M. Verónica Toral-Granda, *The Use of Calcareous Spicules for the Identification of the Galápagos Sea Cucumber Isostichopus fuscus on the International Market* (SPC Beche-de-mer Information Bulletin 22, 2005), pp. 3–5.
+
 [^28]: Castrejón Mauricioa, Viteri Cesarb, Moreno Jersonb, Vera Marianab, and Luis Suárez, *Galapagos Islands, Ecuador: Improving the Spiny Lobster Fishery in the Galapagos Marine Reserve* (Conservation International, 2017), pp. 1-5.
+
 [^29]: John Potts, *Galapagos Tortoise: Where, When & How to Spot These Gentle Giants* (Happy Gringo Travel, n.d.).
+
 [^30]: Jerry Guo, *The Galápagos Islands Kiss Their Goat Problem Good* (Science, 2006), pp. 1567.
+
 [^31]: WildAid, *NGOs Call on Thai Government to Ban Shark Fin at Banquets* (WildAid, 2019).
