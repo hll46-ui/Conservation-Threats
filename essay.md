@@ -157,9 +157,7 @@ If you're interested in continuing to learn about the Galápagos' rich history a
 <br>
 
 <div markdown="1" style="display: none;">
-[^14] [^15] [^16] [^17] [^18] [^19] [^20] [^21]
-[^22] [^23] [^24] [^25] [^26] [^27] [^28] [^29]
-[^30] [^31] 
+[^27] [^28] [^29] [^30] [^31] 
 </div>
 
 [^1]: Jimmy Martínez-Ortiz, Alexandre M. Aires-da-Silva, Cleridy E. Lennert-Cody, and Mark N. Maunder, *The Ecuadorian Artisanal Fishery for Large Pelagics: Species Composition and Spatio-Temporal Dynamics* (PLOS ONE, 2015).
@@ -174,8 +172,7 @@ If you're interested in continuing to learn about the Galápagos' rich history a
 [^10]: Renato Cáceres, Jeremy Pittman, Mauricio Castrejón, and Peter Deadman, *The Evolution of Polycentric Governance in the Galapagos Small-Scale Fishing Sector* (Environmental Management, 2022).
 [^11]: Elisa Bonaccorso et al., *International Fisheries Threaten Globally Endangered Sharks in the Eastern Tropical Pacific Ocean: The Case of the Fu Yuan Yu Leng 999 Reefer Vessel Seized Within the Galápagos Marine Reserve* (Scientific Reports, 2021).
 [^12]: Silvia Bor, *Chinese Vessel Crew Detained in Galápagos Marine Reserve Sentenced for Transport and Possession of Endangered Sharks* (WildAid, 2017).
-[^13]: Laurenne Schiller, Juan José Alava, Jack Grove, Günther Reck, and Daniel Pauly, *The demise of Darwin’s fishes: evidence of fishing down and illegal
-shark finning in the Galápagos Islands* (John Wiley & Sons, 2015), pp. 431–446.
+[^13]: Laurenne Schiller, Juan José Alava, Jack Grove, Günther Reck, and Daniel Pauly, *The demise of Darwin’s fishes: evidence of fishing down and illegal shark finning in the Galápagos Islands* (John Wiley & Sons, 2015), pp. 431–446.
 [^14]: Vishwanie Maharaj, *Complications of Designing Tenure Rights Programs for Highly Migratory Fisheries: Eastern Pacific Tropical Tuna Fisheries* (Food and Agriculture Organization of the United Nations, n.d.).
 [^15]: UNESCO World Heritage Centre, *Galápagos Islands: State of Conservation* (UNESCO, n.d.).
 [^16]: International Union for Conservation of Nature, *Thirteen World Heritage Sites Stay on Danger List* (IUCN, 2009).
