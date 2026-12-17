@@ -50,7 +50,7 @@
   <div class="title-card">
     <!-- EDIT ZONE: change this heading to your project title -->
     <h1>The Galápagos Islands: Conservation and Conflict</h1>
-    <p>A Spatial mapping of the Galápagos Islands' to connecting places and local events that both aided and inhibited in the islands' conservation from 1979-2019.</p>
+    <p>A spatial mapping of the Galápagos Islands' to connecting places and local events that both aided and inhibited in the islands' conservation from 1979-2019.</p>
   </div>
   <div class="legend">
     <div class="row"><span class="dot within"></span>Within</div>
@@ -63,12 +63,13 @@
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="timeslider.js"></script>
   <script>
-    
+
+    const worldBounds = [[-85, -180], [85, 180]];
     const map = L.map("map").setView([20,20],3);
 
     // Free dark basemap from Esri (no API key). Do not change this.
-    L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",{maxZoom:19,attribution:"Imagery &copy; Esri"}).addTo(map);
-L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}",{maxZoom:19,opacity:0.9}).addTo(map);
+    L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",{noWrap=true, maxBounds:worldBounds, maxZoom:19, attribution:"Imagery &copy; Esri"}).addTo(map);
+L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}",{noWrap=true, maxBounds:worldBounds, maxZoom:19, opacity:0.9}).addTo(map);
 
     function clean(v){ return (v===null||v===undefined)?"":String(v).trim(); }
     function cat(p){ return clean(p.type || p.Type).toLowerCase(); }
