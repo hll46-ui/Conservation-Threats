@@ -33,3 +33,4 @@ For a deeper dive into the development of the map, the selection of places, and 
 
 [^1]: Galapagos Conservation Trust, [*Global relevance*](https://galapagosconservation.org.uk/about-galapagos/why-galapagos-matters/global-relevance/) (Galapagos Conservation Trust, n.d.).
 [^2]: Galápagos Conservancy, [*Biodiversity*](https://www.galapagos.org/about_galapagos/biodiversity/) (Galápagos Conservancy, n.d.).
+{% include author.html %}
