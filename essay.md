@@ -223,3 +223,4 @@ If you're interested in continuing to learn about the Galápagos' rich history a
 [^30]: Jerry Guo, *The Galápagos Islands Kiss Their Goat Problem Good* (Science, 2006), p. 1567.
 
 [^31]: WildAid, *NGOs Call on Thai Government to Ban Shark Fin at Banquets* (WildAid, 2019).
+{% include author.html %}
