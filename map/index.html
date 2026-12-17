@@ -135,7 +135,7 @@ L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Reference/Worl
     }).catch(e=>console.warn("polygons:",e));
 
     flowLayer.addTo(map); polyLayer.addTo(map); linesLayer.addTo(map); pointsLayer.addTo(map);
-    L.control.layers(null,{"Places":pointsLayer,"Connections":flowLayer,"Routes":linesLayer,"Regions":polyLayer},{collapsed:false}).addTo(map);
+    L.control.layers(null,{"Places":pointsLayer,"Connections":flowLayer,"Regions":polyLayer},{collapsed:false}).addTo(map);
   </script>
 </body>
 </html>
