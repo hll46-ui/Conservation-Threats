@@ -1,2 +1,2 @@
 # Threats to Conservation
-This website is about conservation policy and threats to the Galápagos Islands.
+The spatial history of domestic and foreign conservation policies and threats to the Galápagos Islands.
