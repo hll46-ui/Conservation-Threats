@@ -58,11 +58,7 @@
     <div class="row"><span class="dot places"></span>Places</div>
     <div class="row"><span class="poly"></span>Regions</div>
     <div class="row"><b>Connections</b></div>
-    <div class="sub">
-      <div class="row"><span class="sw fishing"></span>Fishing</div>
-      <div class="row"><span class="sw migration"></span>Migration / Tourism</div>
-      <div class="row"><span class="sw policy"></span>Policy</div>
-    </div>
+    <div class="sub" id="legend-connections"></div>
   </div>
 
   <div id="map"></div>
@@ -107,6 +103,21 @@
       return DEFAULT_LINE_COLOR;
     }
 
+    // Build the legend rows from the list above
+    (function(){
+      const box = document.getElementById("legend-connections");
+      CONNECTION_TYPES.forEach(function(type){
+        const row = document.createElement("div");
+        row.className = "row";
+        const sw = document.createElement("span");
+        sw.className = "sw";
+        sw.style.borderColor = type.color;
+        row.appendChild(sw);
+        row.appendChild(document.createTextNode(type.label));
+        box.appendChild(row);
+      });
+    })();
+    
     // Set to true to also draw gray curved links from the MAIN point to each "connected" point
     const SHOW_PLACE_LINKS = false;
 
