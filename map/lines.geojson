@@ -58,7 +58,7 @@
     "Name": "Domestic Fishing: Manta and Puerto Ayora",
     "Description": "This line connects the mainland fishing economy, represented by the port of Manta, to the fishing-limit protests around Puerto Ayora. This port fueled extensive fishing around the Galápagos which harmed the livelihoods of fishermen on the islands, contributing to their protests.",
     "Date": "1994", "End": "2004",
-    "layer": "Domestic fishing"
+    "layer": "Fishing"
    },
    "geometry": {
     "type": "LineString",
