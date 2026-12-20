@@ -58,7 +58,8 @@
     <p>A spatial mapping of the Galápagos Islands' to connecting places and local events that both aided and inhibited in the islands' conservation from 1979-2019.</p>
   </div>
 
-  <div class="legend">
+  <div class="legend closed" id="legend">
+  <button class="tab" id="legendtab" type="button">▲ Guide</button>
     <div class="row"><b>Places</b></div>
     <div class="sub">
       <div class="row"><span class="dot within"></span>Within</div>
@@ -209,6 +210,14 @@
 
     polyLayer.addTo(map); linesLayer.addTo(map); pointsLayer.addTo(map);
     L.control.layers(null,{"Places":pointsLayer,"Connections":linesLayer,"Regions":polyLayer},{collapsed:false}).addTo(map);
+    
+    // Guide popout: click the tab to open/close
+    const legendBox = document.getElementById("legend");
+    const legendTab = document.getElementById("legendtab");
+    legendTab.addEventListener("click", function(){
+      const closed = legendBox.classList.toggle("closed");
+      legendTab.textContent = closed ? "▲ Guide" : "▼ Guide";
+    });
   </script>
 </body>
 </html>
