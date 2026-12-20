@@ -79,7 +79,7 @@
     // ---- Map limits: people can't zoom out past minZoom or pan past worldBounds ----
     const worldBounds = [[-85, -180], [85, 180]];
     const map = L.map("map", {
-      minZoom: 3,                // raise to 4 to restrict zooming out even more
+      minZoom: 2,                // raise to 4 to restrict zooming out even more
       maxZoom: 19,
       maxBounds: worldBounds,
       maxBoundsViscosity: 1.0    // 1.0 = hard wall at the edges
