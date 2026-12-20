@@ -19,7 +19,8 @@
     .legend .row b{ color:#fff; }
     .legend .sub{ margin-left:18px; }
     .legend .dot{ width:12px; height:12px; border-radius:50%; margin-right:9px; }
-    .legend .dot.places{ background:linear-gradient(135deg,#ff6b4a 50%,#4ad8ff 50%); }
+    .legend .dot.within{ background:#ff6b4a; box-shadow:0 0 8px #ff6b4a; }
+    .legend .dot.connected{ background:#4ad8ff; box-shadow:0 0 8px #4ad8ff; }    
     .legend .poly{ width:12px; height:12px; background:rgba(120,160,255,0.25); border:1px solid #7aa0ff; margin-right:9px; }
     .legend .sw{ width:22px; height:0; border-top:3px dotted; margin-right:7px; }
 
@@ -55,7 +56,11 @@
   </div>
 
   <div class="legend">
-    <div class="row"><span class="dot places"></span>Places</div>
+    <div class="row"><b>Places</b></div>
+    <div class="sub">
+      <div class="row"><span class="dot within"></span>Within</div>
+      <div class="row"><span class="dot connected"></span>Connected</div>
+    </div>    
     <div class="row"><span class="poly"></span>Regions</div>
     <div class="row"><b>Connections</b></div>
     <div class="sub" id="legend-connections"></div>
