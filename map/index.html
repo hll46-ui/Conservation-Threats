@@ -22,9 +22,6 @@
     .legend .dot.places{ background:linear-gradient(135deg,#ff6b4a 50%,#4ad8ff 50%); }
     .legend .poly{ width:12px; height:12px; background:rgba(120,160,255,0.25); border:1px solid #7aa0ff; margin-right:9px; }
     .legend .sw{ width:22px; height:0; border-top:3px dotted; margin-right:7px; }
-    .legend .sw.fishing{ border-color:#3fa9ff; }
-    .legend .sw.migration{ border-color:#ffd36b; }
-    .legend .sw.policy{ border-color:#ff4d4d; }
 
     /* Popups */
     .leaflet-popup-content-wrapper{ background:#121831; color:#eaf0ff; border-radius:8px; box-shadow:0 6px 30px rgba(0,0,0,0.7); }
@@ -91,19 +88,22 @@
 
     function clean(v){ return (v===null||v===undefined)?"":String(v).trim(); }
     function cat(p){ return clean(p.type || p.Type).toLowerCase(); }
+    
+    // ---- CONNECTION TYPES: edit colors/labels here (legend updates automatically) ----
+    // "match" = text to look for in the "layer" property of each line in lines.geojson
+    // (not case sensitive, and partial matches work, e.g. "International Oversight" matches "international")
+    const CONNECTION_TYPES = [
+      { match:"governing",     label:"Governing",              color:"#ff4d4d" },  // red
+      { match:"international", label:"International oversight", color:"#b388ff" },  // purple
+      { match:"fishing",       label:"Fishing",                color:"#3fa9ff" },  // blue
+      { match:"conservation",  label:"Conservation support",   color:"#4cd964" },  // green
+      { match:"tourism",       label:"Tourism",                color:"#ffd36b" }   // yellow
+    ];
+    const DEFAULT_LINE_COLOR = "#b8c4e6";  // In case of error: used if a line's layer doesn't match any type above
 
-    // ---- LINE COLORS: edit these to change colors ----
-    // In lines.geojson, give each line a property "theme": "fishing", "migration", "tourism", or "policy"
-    const LINE_COLORS = {
-      fishing:   "#3fa9ff",  // blue
-      migration: "#ffd36b",  // yellow
-      tourism:   "#ffd36b",  // yellow
-      policy:    "#ff4d4d"   // red
-    };
-    const DEFAULT_LINE_COLOR = "#9b7bff";  // used if a line has no theme
     function lineColor(p){
-      const t = clean(p.theme || p.Theme || p.category || p.Category).toLowerCase();
-      for (const key in LINE_COLORS){ if (t.indexOf(key) > -1) return LINE_COLORS[key]; }
+      const t = clean(p.layer || p.Layer).toLowerCase();
+      for (const type of CONNECTION_TYPES){ if (t.indexOf(type.match) > -1) return type.color; }
       return DEFAULT_LINE_COLOR;
     }
 
