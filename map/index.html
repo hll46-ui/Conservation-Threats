@@ -142,7 +142,7 @@
       if(!allBounds.length) return;
       const b=L.latLngBounds(allBounds[0]);
       for(let i=1;i<allBounds.length;i++) b.extend(allBounds[i]);
-      map.fitBounds(b,{padding:[70,70]});
+      map.fitBounds(b,{padding:[100,100]});
     }
 
     function curve(a,b){
