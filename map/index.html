@@ -3,11 +3,6 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <!-- ===================================================================== -->
-  <!--  EDIT ZONE: your project title. Change ONLY the text between the tags. -->
-  <!--  Change it in BOTH places below (the <title> and the <h1>).           -->
-  <!-- ===================================================================== -->
   <title>The Galápagos Islands: Conservation and Conflict</title>
 
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
@@ -17,13 +12,21 @@
     .title-card{ position:absolute; top:18px; left:18px; z-index:1000; background:rgba(16,22,40,0.88); color:#eaf0ff; padding:16px 20px; border-radius:10px; max-width:300px; border:1px solid rgba(120,160,255,0.25); box-shadow:0 4px 30px rgba(0,0,0,0.6); }
     .title-card h1{ margin:0 0 6px; font-size:1.2rem; font-weight:700; color:#fff; }
     .title-card p{ margin:0; font-size:0.82rem; color:#9fb3d9; line-height:1.5; }
+
+    /* Legend */
     .legend{ position:absolute; bottom:24px; left:18px; z-index:1000; background:rgba(16,22,40,0.88); color:#cdd8f0; padding:12px 16px; border-radius:10px; font-size:0.8rem; border:1px solid rgba(120,160,255,0.25); box-shadow:0 4px 30px rgba(0,0,0,0.6); }
     .legend .row{ display:flex; align-items:center; margin:5px 0; }
+    .legend .row b{ color:#fff; }
+    .legend .sub{ margin-left:18px; }
     .legend .dot{ width:12px; height:12px; border-radius:50%; margin-right:9px; }
-    .legend .within{ background:#ff6b4a; box-shadow:0 0 8px #ff6b4a; }
-    .legend .connected{ background:#4ad8ff; box-shadow:0 0 8px #4ad8ff; }
-    .legend .flow{ width:20px; height:0; border-top:2px solid #ffd36b; margin-right:7px; box-shadow:0 0 6px #ffd36b; }
+    .legend .dot.places{ background:linear-gradient(135deg,#ff6b4a 50%,#4ad8ff 50%); }
     .legend .poly{ width:12px; height:12px; background:rgba(120,160,255,0.25); border:1px solid #7aa0ff; margin-right:9px; }
+    .legend .sw{ width:22px; height:0; border-top:3px dotted; margin-right:7px; }
+    .legend .sw.fishing{ border-color:#3fa9ff; }
+    .legend .sw.migration{ border-color:#ffd36b; }
+    .legend .sw.policy{ border-color:#ff4d4d; }
+
+    /* Popups */
     .leaflet-popup-content-wrapper{ background:#121831; color:#eaf0ff; border-radius:8px; box-shadow:0 6px 30px rgba(0,0,0,0.7); }
     .leaflet-popup-tip{ background:#121831; }
     .leaflet-popup-content{ margin:0; }
@@ -42,36 +45,70 @@
     .leaflet-control-layers{ background:rgba(16,22,40,0.9); color:#cdd8f0; border:1px solid rgba(120,160,255,0.25); border-radius:8px; }
     .leaflet-control-layers label{ color:#cdd8f0; }
     .leaflet-bar a{ background:#121831; color:#cdd8f0; border-color:#2a3350; }
+
+    /* Moving dotted lines */
     @keyframes flow { to { stroke-dashoffset:-1000; } }
-    .flow-line{ stroke-dasharray:8 12; animation:flow 30s linear infinite; }
+    .flow-line{ stroke-dasharray:2 10; stroke-linecap:round; animation:flow 40s linear infinite; }
   </style>
 </head>
 <body>
   <div class="title-card">
-    <!-- EDIT ZONE: change this heading to your project title -->
     <h1>The Galápagos Islands: Conservation and Conflict</h1>
-    <p>A Spatial mapping of the Galápagos Islands' to connecting places and local events that both aided and inhibited in the islands' conservation from 1979-2019.</p>
+    <p>A spatial mapping of the Galápagos Islands' to connecting places and local events that both aided and inhibited in the islands' conservation from 1979-2019.</p>
   </div>
+
   <div class="legend">
-    <div class="row"><span class="dot within"></span>Within</div>
-    <div class="row"><span class="dot connected"></span>Connected</div>
-    <div class="row"><span class="flow"></span>Connection</div>
-    <div class="row"><span class="poly"></span>Region</div>
+    <div class="row"><span class="dot places"></span>Places</div>
+    <div class="row"><span class="poly"></span>Regions</div>
+    <div class="row"><b>Connections</b></div>
+    <div class="sub">
+      <div class="row"><span class="sw fishing"></span>Fishing</div>
+      <div class="row"><span class="sw migration"></span>Migration / Tourism</div>
+      <div class="row"><span class="sw policy"></span>Policy</div>
+    </div>
   </div>
+
   <div id="map"></div>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <!-- <script src="timeslider.js"></script> -->
   <script>
-    
-    const map = L.map("map").setView([20,20],3);
 
-    // Free dark basemap from Esri (no API key). Do not change this.
-    L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",{maxZoom:19,attribution:"Imagery &copy; Esri"}).addTo(map);
-L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}",{maxZoom:19,opacity:0.9}).addTo(map);
+    // ---- Map limits: people can't zoom out past minZoom or pan past worldBounds ----
+    const worldBounds = [[-85, -180], [85, 180]];
+    const map = L.map("map", {
+      minZoom: 3,                // raise to 4 to restrict zooming out even more
+      maxZoom: 19,
+      maxBounds: worldBounds,
+      maxBoundsViscosity: 1.0    // 1.0 = hard wall at the edges
+    }).setView([20, 20], 3);
+
+    // Free Esri basemap (no API key). 'bounds' + 'noWrap' stop tiles repeating.
+    L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+      {noWrap:true, bounds:worldBounds, maxZoom:19, attribution:"Imagery &copy; Esri"}).addTo(map);
+    L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}",
+      {noWrap:true, bounds:worldBounds, maxZoom:19, opacity:0.9}).addTo(map);
 
     function clean(v){ return (v===null||v===undefined)?"":String(v).trim(); }
     function cat(p){ return clean(p.type || p.Type).toLowerCase(); }
+
+    // ---- LINE COLORS: edit these to change colors ----
+    // In lines.geojson, give each line a property "theme": "fishing", "migration", "tourism", or "policy"
+    const LINE_COLORS = {
+      fishing:   "#3fa9ff",  // blue
+      migration: "#ffd36b",  // yellow
+      tourism:   "#ffd36b",  // yellow
+      policy:    "#ff4d4d"   // red
+    };
+    const DEFAULT_LINE_COLOR = "#9b7bff";  // used if a line has no theme
+    function lineColor(p){
+      const t = clean(p.theme || p.Theme || p.category || p.Category).toLowerCase();
+      for (const key in LINE_COLORS){ if (t.indexOf(key) > -1) return LINE_COLORS[key]; }
+      return DEFAULT_LINE_COLOR;
+    }
+
+    // Set to true to also draw gray curved links from the MAIN point to each "connected" point
+    const SHOW_PLACE_LINKS = false;
 
     function popupHtml(p){
       const name=clean(p.Name)||clean(p.name)||"Untitled", date=clean(p.Date)||clean(p.date),
@@ -87,10 +124,15 @@ L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Reference/Worl
       return h+'</div></div>';
     }
 
-    const pointsLayer=L.layerGroup(), flowLayer=L.layerGroup(), linesLayer=L.layerGroup(), polyLayer=L.layerGroup();
+    const pointsLayer=L.layerGroup(), linesLayer=L.layerGroup(), polyLayer=L.layerGroup();
     const allBounds=[];
     function remember(l){ if(l.getBounds&&l.getBounds().isValid()) allBounds.push(l.getBounds()); }
-    function fit(){ if(!allBounds.length) return; let b=allBounds[0]; for(let i=1;i<allBounds.length;i++) b=b.extend(allBounds[i]); map.fitBounds(b,{padding:[70,70]}); }
+    function fit(){
+      if(!allBounds.length) return;
+      const b=L.latLngBounds(allBounds[0]);
+      for(let i=1;i<allBounds.length;i++) b.extend(allBounds[i]);
+      map.fitBounds(b,{padding:[70,70]});
+    }
 
     function curve(a,b){
       const offset=Math.hypot(b[0]-a[0],b[1]-a[1])*0.15;
@@ -100,13 +142,13 @@ L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Reference/Worl
       return pts;
     }
 
+    // ---- Places ----
     fetch("points.geojson").then(r=>r.json()).then(function(data){
       let mainLatLng=null; const connected=[];
       const gj=L.geoJSON(data,{
         pointToLayer:function(f,latlng){
           const p=f.properties||{}, c=cat(p);
           const isWithin=(c==="within");
-          // colour: within = orange, connected = cyan, no type = soft blue (still looks fine)
           const color = isWithin?"#ff6b4a" : (c==="connected"?"#4ad8ff":"#8aa6e0");
           if(clean(p.Description).toUpperCase().indexOf("MAIN")>-1) mainLatLng=latlng;
           if(c==="connected") connected.push(latlng);
@@ -120,22 +162,34 @@ L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Reference/Worl
       });
       gj.addTo(pointsLayer); remember(gj);
       if(!mainLatLng && gj.getLayers().length && gj.getLayers()[0].getLatLng) mainLatLng=gj.getLayers()[0].getLatLng();
-      if(mainLatLng){ connected.forEach(function(ll){ L.polyline(curve([mainLatLng.lat,mainLatLng.lng],[ll.lat,ll.lng]),{color:"#ffd36b",weight:2,opacity:0.7,className:"flow-line"}).addTo(flowLayer); }); }
+      if(SHOW_PLACE_LINKS && mainLatLng){
+        connected.forEach(function(ll){
+          L.polyline(curve([mainLatLng.lat,mainLatLng.lng],[ll.lat,ll.lng]),
+            {color:"#b8c4e6",weight:2,opacity:0.7,className:"flow-line"}).addTo(linesLayer);
+        });
+      }
       fit();
     }).catch(e=>console.warn("points:",e));
 
+    // ---- Connections (animated dotted lines, colored by theme) ----
     fetch("lines.geojson").then(r=>r.json()).then(function(data){
-      const gj=L.geoJSON(data,{style:{color:"#9b7bff",weight:2.5,opacity:0.85,dashArray:"7 7"},onEachFeature:function(f,l){l.bindPopup(popupHtml(f.properties||{}));}});
+      const gj=L.geoJSON(data,{
+        style:function(f){
+          return {color:lineColor(f.properties||{}), weight:3.5, opacity:0.95, className:"flow-line"};
+        },
+        onEachFeature:function(f,l){ l.bindPopup(popupHtml(f.properties||{})); }
+      });
       gj.addTo(linesLayer); remember(gj); fit();
     }).catch(e=>console.warn("lines:",e));
 
+    // ---- Regions ----
     fetch("polygons.geojson").then(r=>r.json()).then(function(data){
       const gj=L.geoJSON(data,{style:{color:"#7aa0ff",weight:1.5,fillColor:"#7aa0ff",fillOpacity:0.12},onEachFeature:function(f,l){l.bindPopup(popupHtml(f.properties||{}));}});
       gj.addTo(polyLayer); remember(gj); fit();
     }).catch(e=>console.warn("polygons:",e));
 
-    flowLayer.addTo(map); polyLayer.addTo(map); linesLayer.addTo(map); pointsLayer.addTo(map);
-    L.control.layers(null,{"Places":pointsLayer,"Connections":flowLayer,"Routes":linesLayer,"Regions":polyLayer},{collapsed:false}).addTo(map);
+    polyLayer.addTo(map); linesLayer.addTo(map); pointsLayer.addTo(map);
+    L.control.layers(null,{"Places":pointsLayer,"Connections":linesLayer,"Regions":polyLayer},{collapsed:false}).addTo(map);
   </script>
 </body>
 </html>
